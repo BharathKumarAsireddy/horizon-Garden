@@ -8,17 +8,24 @@ import TypeCard from "@/components/site/TypeCard";
 import FinalCta from "@/components/site/FinalCta";
 import Footer from "@/components/site/Footer";
 import { woodMulchTypes } from "@/lib/site-data";
+import { breadcrumbSchema, jsonLd, pageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "Mulch",
   description:
-    "Wood mulch in every color and finish we carry at our Loxahatchee Groves yard.",
-  alternates: { canonical: "/products/mulch" },
-};
+    "Red, brown, black, cypress, pine bark, eucalyptus and more — mulch in bags or bulk by the yard in Loxahatchee Groves, FL. Pickup or Palm Beach County delivery.",
+  path: "/products/mulch",
+});
 
 export default function MulchPage() {
   return (
     <div className="w-full overflow-x-hidden">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={jsonLd(
+          breadcrumbSchema([{ name: "Products", path: "/products" }, { name: "Mulch", path: "/products/mulch" }]),
+        )}
+      />
       <Nav />
       <PageBanner
         eyebrow="Mulch"

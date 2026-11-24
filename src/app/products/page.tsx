@@ -7,17 +7,24 @@ import MulchVarieties from "@/components/site/MulchVarieties";
 import HowItWorks from "@/components/site/HowItWorks";
 import FinalCta from "@/components/site/FinalCta";
 import Footer from "@/components/site/Footer";
+import { breadcrumbSchema, jsonLd, pageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Products",
+export const metadata: Metadata = pageMetadata({
+  title: "Plants & Landscape Supplies",
   description:
-    "Landscape plants, flowers, topiaries, mulch, topsoil, aggregate, and sand — pro-grade materials stocked at our Loxahatchee Groves yard.",
-  alternates: { canonical: "/products" },
-};
+    "Landscape plants, flowers, annuals, topiaries, mulch, topsoil, sand and rock at our Loxahatchee Groves nursery — pickup or delivery across Palm Beach County.",
+  path: "/products",
+});
 
 export default function ProductsPage() {
   return (
     <div className="w-full overflow-x-hidden">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={jsonLd(
+          breadcrumbSchema([{ name: "Products", path: "/products" }]),
+        )}
+      />
       <Nav />
       <PageBanner
         eyebrow="Our Products"

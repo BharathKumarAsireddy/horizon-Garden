@@ -8,13 +8,14 @@ import ServiceAreas from "@/components/site/ServiceAreas";
 import Testimonials from "@/components/site/Testimonials";
 import FinalCta from "@/components/site/FinalCta";
 import Footer from "@/components/site/Footer";
+import { pageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "About Us",
   description:
-    "Horizon Gardens grew out of a 20+ year Palm Beach County landscape company. Meet the team behind the yard in Loxahatchee Groves, FL.",
-  alternates: { canonical: "/about" },
-};
+    "Horizon Gardens grew out of a 20+ year Palm Beach County landscape company. Meet the team behind our plant nursery and supply yard in Loxahatchee Groves, FL.",
+  path: "/about",
+});
 
 export default function AboutPage() {
   return (

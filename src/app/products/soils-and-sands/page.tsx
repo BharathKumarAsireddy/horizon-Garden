@@ -8,17 +8,24 @@ import TypeCard from "@/components/site/TypeCard";
 import FinalCta from "@/components/site/FinalCta";
 import Footer from "@/components/site/Footer";
 import { soilTypes, sandTypes } from "@/lib/site-data";
+import { breadcrumbSchema, jsonLd, pageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Soils & Sands",
+export const metadata: Metadata = pageMetadata({
+  title: "Topsoil, Compost & Sand",
   description:
-    "Topsoil, compost blends, and specialty sands — every soil and sand type we carry at our Loxahatchee Groves yard.",
-  alternates: { canonical: "/products/soils-and-sands" },
-};
+    "Topsoil, Black Cow, mushroom compost, potting soil, mason sand, red clay and more in Loxahatchee Groves, FL. Bulk pickup or delivery in Palm Beach County.",
+  path: "/products/soils-and-sands",
+});
 
 export default function SoilsAndSandsPage() {
   return (
     <div className="w-full overflow-x-hidden">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={jsonLd(
+          breadcrumbSchema([{ name: "Products", path: "/products" }, { name: "Soils & Sands", path: "/products/soils-and-sands" }]),
+        )}
+      />
       <Nav />
       <PageBanner
         eyebrow="Soils & Sands"

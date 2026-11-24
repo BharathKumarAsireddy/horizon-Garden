@@ -10,17 +10,24 @@ import ProductGallery from "@/components/site/ProductGallery";
 import { productGalleries } from "@/lib/gallery";
 import FinalCta from "@/components/site/FinalCta";
 import Footer from "@/components/site/Footer";
+import { breadcrumbSchema, jsonLd, pageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "Annuals",
   description:
-    "Fresh annuals that bring fast, vibrant color to your landscape — rotated with the seasons.",
-  alternates: { canonical: "/products/annuals" },
-};
+    "Fresh annuals for fast, vibrant color, rotated with the seasons at our Loxahatchee Groves, FL nursery. Serving Wellington, Royal Palm Beach and Palm Beach County.",
+  path: "/products/annuals",
+});
 
 export default function AnnualsPage() {
   return (
     <div className="w-full overflow-x-hidden">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={jsonLd(
+          breadcrumbSchema([{ name: "Products", path: "/products" }, { name: "Annuals", path: "/products/annuals" }]),
+        )}
+      />
       <Nav />
       <PageBanner
         eyebrow="Annuals"

@@ -10,17 +10,24 @@ import ProductGallery from "@/components/site/ProductGallery";
 import { productGalleries } from "@/lib/gallery";
 import FinalCta from "@/components/site/FinalCta";
 import Footer from "@/components/site/Footer";
+import { breadcrumbSchema, jsonLd, pageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "Flowers",
   description:
-    "Seasonal blooms and year-round color to brighten up any yard, garden bed, or planter.",
-  alternates: { canonical: "/products/flowers" },
-};
+    "Seasonal blooms and year-round flowering plants for South Florida yards, beds and planters at our Loxahatchee Groves, FL nursery. Pickup or delivery.",
+  path: "/products/flowers",
+});
 
 export default function FlowersPage() {
   return (
     <div className="w-full overflow-x-hidden">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={jsonLd(
+          breadcrumbSchema([{ name: "Products", path: "/products" }, { name: "Flowers", path: "/products/flowers" }]),
+        )}
+      />
       <Nav />
       <PageBanner
         eyebrow="Flowers"

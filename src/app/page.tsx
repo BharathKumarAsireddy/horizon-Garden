@@ -10,6 +10,7 @@ import Faq from "@/components/site/Faq";
 import ContactSection from "@/components/site/ContactSection";
 import VisitUs from "@/components/site/VisitUs";
 import Footer from "@/components/site/Footer";
+import { faqSchema, jsonLd } from "@/lib/seo";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/" },
@@ -18,6 +19,10 @@ export const metadata: Metadata = {
 export default function Home() {
   return (
     <div className="w-full overflow-x-hidden">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={jsonLd(faqSchema)}
+      />
       <Nav />
       <Hero />
       <Stats />

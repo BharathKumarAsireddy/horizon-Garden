@@ -1,7 +1,14 @@
 import type { Metadata } from "next";
 import { Inter, Playfair_Display } from "next/font/google";
 import "./globals.css";
-import { INSTAGRAM_URL, PHONE_TEL, SITE_URL } from "@/lib/site-data";
+import { SITE_URL } from "@/lib/site-data";
+import {
+  DEFAULT_DESCRIPTION,
+  DEFAULT_TITLE,
+  SITE_NAME,
+  jsonLd,
+  localBusinessSchema,
+} from "@/lib/seo";
 
 const inter = Inter({
   variable: "--font-inter",
@@ -18,60 +25,30 @@ const playfairDisplay = Playfair_Display({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Horizon Gardens | South Florida Landscape Supply Yard",
-    template: "%s | Horizon Gardens",
+    default: DEFAULT_TITLE,
+    template: `%s | ${SITE_NAME}`,
   },
-  description:
-    "Horizon Gardens Inc. is a plant nursery and garden center located in Loxahatchee Groves, Florida, serving homeowners, landscapers, contractors and property owners throughout Palm Beach County. We offer a wide selection of landscape plants, flowers, annuals, topiaries, mulch, topsoil, sand, aggregate and landscape materials, along with professional landscaping services for residential and commercial properties.",
+  description: DEFAULT_DESCRIPTION,
+  applicationName: SITE_NAME,
+  category: "Plant Nursery",
   openGraph: {
     type: "website",
     locale: "en_US",
-    siteName: "Horizon Gardens",
-    title: "Horizon Gardens | South Florida Landscape Supply Yard",
-    description:
-      "Plant nursery and garden center in Loxahatchee Groves, FL serving Palm Beach County with landscape plants, mulch, topsoil, sand, aggregate, and landscaping services.",
+    siteName: SITE_NAME,
+    url: "/",
+    title: DEFAULT_TITLE,
+    description: DEFAULT_DESCRIPTION,
   },
-};
-
-const localBusinessSchema = {
-  "@context": "https://schema.org",
-  "@type": "GardenStore",
-  name: "Horizon Gardens",
-  legalName: "Horizon Gardens Inc.",
-  description: metadata.description,
-  url: SITE_URL,
-  telephone: `+1${PHONE_TEL}`,
-  address: {
-    "@type": "PostalAddress",
-    streetAddress: "230 D Rd",
-    addressLocality: "Loxahatchee Groves",
-    addressRegion: "FL",
-    postalCode: "33470",
-    addressCountry: "US",
+  twitter: {
+    card: "summary_large_image",
+    title: DEFAULT_TITLE,
+    description: DEFAULT_DESCRIPTION,
   },
-  areaServed: "Palm Beach County, FL",
-  openingHoursSpecification: [
-    {
-      "@type": "OpeningHoursSpecification",
-      dayOfWeek: [
-        "Monday",
-        "Tuesday",
-        "Wednesday",
-        "Thursday",
-        "Friday",
-        "Saturday",
-      ],
-      opens: "07:30",
-      closes: "16:00",
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      dayOfWeek: "Sunday",
-      opens: "09:00",
-      closes: "15:00",
-    },
-  ],
-  sameAs: [INSTAGRAM_URL],
+  // Paste the content value from Google Search Console's "HTML tag"
+  // verification method into NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION.
+  verification: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION
+    ? { google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION }
+    : undefined,
 };
 
 export default function RootLayout({
@@ -90,7 +67,7 @@ export default function RootLayout({
         />
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }}
+          dangerouslySetInnerHTML={jsonLd(localBusinessSchema)}
         />
       </head>
       <body className="antialiased">{children}</body>

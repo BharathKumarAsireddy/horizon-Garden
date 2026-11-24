@@ -10,17 +10,24 @@ import ProductGallery from "@/components/site/ProductGallery";
 import { productGalleries } from "@/lib/gallery";
 import FinalCta from "@/components/site/FinalCta";
 import Footer from "@/components/site/Footer";
+import { breadcrumbSchema, jsonLd, pageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Landscape Plants",
+export const metadata: Metadata = pageMetadata({
+  title: "Landscape Plants & Palms",
   description:
-    "Hardy, sun-ready landscape plants picked for South Florida's heat, humidity, and sandy soil.",
-  alternates: { canonical: "/products/landscape-plants" },
-};
+    "Hardy landscape plants and palms grown for South Florida heat, humidity and sandy soil. Shop our Loxahatchee Groves nursery or get delivery in Palm Beach County.",
+  path: "/products/landscape-plants",
+});
 
 export default function LandscapePlantsPage() {
   return (
     <div className="w-full overflow-x-hidden">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={jsonLd(
+          breadcrumbSchema([{ name: "Products", path: "/products" }, { name: "Landscape Plants", path: "/products/landscape-plants" }]),
+        )}
+      />
       <Nav />
       <PageBanner
         eyebrow="Landscape Plants"

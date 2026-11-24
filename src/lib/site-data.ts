@@ -480,6 +480,15 @@ export const HOURS = [
   { days: "Sunday", time: "9:00 AM – 3:00 PM" },
 ];
 
+// Map pin for the D Rd yard (matches the BBB listing).
+export const GEO = { latitude: 26.685722, longitude: -80.273239 };
+
+export const BBB_URL =
+  "https://www.bbb.org/us/fl/loxahatchee/profile/plant-nursery/horizon-gardens-inc-0633-92090223";
+
+export const YELLOW_PAGES_URL =
+  "https://www.yellowpages.com/loxahatchee-fl/mip/horizon-gardens-inc-582211387";
+
 export const INSTAGRAM_URL = "https://www.instagram.com/horizongardens.inc/";
 export const FACEBOOK_URL = "#";
 export const GOOGLE_URL =

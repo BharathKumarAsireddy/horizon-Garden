@@ -10,17 +10,24 @@ import ProductGallery from "@/components/site/ProductGallery";
 import { productGalleries } from "@/lib/gallery";
 import FinalCta from "@/components/site/FinalCta";
 import Footer from "@/components/site/Footer";
+import { breadcrumbSchema, jsonLd, pageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "Topiaries",
   description:
-    "Shaped and sculpted topiaries that add instant character to entryways, patios, and gardens.",
-  alternates: { canonical: "/products/topiaries" },
-};
+    "Shaped and sculpted topiaries for entryways, patios and gardens, available at our Loxahatchee Groves, FL nursery with delivery across Palm Beach County.",
+  path: "/products/topiaries",
+});
 
 export default function TopiariesPage() {
   return (
     <div className="w-full overflow-x-hidden">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={jsonLd(
+          breadcrumbSchema([{ name: "Products", path: "/products" }, { name: "Topiaries", path: "/products/topiaries" }]),
+        )}
+      />
       <Nav />
       <PageBanner
         eyebrow="Topiaries"

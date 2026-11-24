@@ -8,17 +8,24 @@ import TypeCard from "@/components/site/TypeCard";
 import FinalCta from "@/components/site/FinalCta";
 import Footer from "@/components/site/Footer";
 import { rockAggregateTypes, rockBoulderTypes } from "@/lib/site-data";
+import { breadcrumbSchema, jsonLd, pageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Aggregate",
+export const metadata: Metadata = pageMetadata({
+  title: "Landscape Rock & Boulders",
   description:
-    "Rocks and boulders — every aggregate type we carry at our Loxahatchee Groves yard.",
-  alternates: { canonical: "/products/aggregate" },
-};
+    "River Jack, Chattahoochee, black lava rock, slate, recycled concrete and boulders in Loxahatchee Groves, FL. Bulk pickup or Palm Beach County delivery.",
+  path: "/products/aggregate",
+});
 
 export default function AggregatePage() {
   return (
     <div className="w-full overflow-x-hidden">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={jsonLd(
+          breadcrumbSchema([{ name: "Products", path: "/products" }, { name: "Aggregate", path: "/products/aggregate" }]),
+        )}
+      />
       <Nav />
       <PageBanner
         eyebrow="Aggregate"

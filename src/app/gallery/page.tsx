@@ -5,13 +5,14 @@ import GalleryGrid from "@/components/site/GalleryGrid";
 import FinalCta from "@/components/site/FinalCta";
 import Footer from "@/components/site/Footer";
 import { galleryImages } from "@/lib/gallery";
+import { pageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "Gallery",
   description:
-    "Take a look around the Horizon Gardens yard in Loxahatchee Groves, FL — flowers, annuals, topiaries, landscape plants and more.",
-  alternates: { canonical: "/gallery" },
-};
+    "Photos from the Horizon Gardens nursery yard in Loxahatchee Groves, FL — palms, flowers, annuals, topiaries, landscape plants and more.",
+  path: "/gallery",
+});
 
 export default function GalleryPage() {
   return (
