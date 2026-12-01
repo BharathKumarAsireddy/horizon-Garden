@@ -30,6 +30,7 @@ const SOCIALS = [
 const QUICK_LINKS = [
   { href: "#home", label: "Home" },
   { href: "#about", label: "About Us" },
+  { href: "/team", label: "Our Team" },
   { href: "#products", label: "Products" },
   { href: "#contact", label: "Contact" },
 ];

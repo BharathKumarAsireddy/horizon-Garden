@@ -11,6 +11,7 @@ import { useActiveSection } from "./useActiveSection";
 const LINKS = [
   { href: "/#home", id: "home", label: "Home" },
   { href: "/about", id: "about", label: "About" },
+  { href: "/team", id: "team", label: "Team" },
   { href: "/products", id: "products", label: "Products" },
   { href: "/gallery", id: "gallery", label: "Gallery" },
   { href: "/#contact", id: "contact", label: "Contact" },
@@ -26,6 +27,8 @@ export default function Nav() {
   const active =
     pathname === "/about"
       ? "about"
+      : pathname === "/team"
+      ? "team"
       : pathname === "/products"
       ? "products"
       : pathname === "/gallery"
