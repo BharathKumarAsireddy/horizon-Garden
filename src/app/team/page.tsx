@@ -12,6 +12,7 @@ import {
   groupPhoto,
   owners,
   team,
+  type CrewPhoto,
   type TeamMember,
 } from "@/lib/team";
 
@@ -82,7 +83,7 @@ function OwnerCard({ person, delay }: { person: TeamMember; delay: number }) {
   );
 }
 
-function MemberCard({ person, delay }: { person: TeamMember; delay: number }) {
+function CrewCard({ person, delay }: { person: CrewPhoto; delay: number }) {
   return (
     <Reveal
       delay={delay}
@@ -97,14 +98,6 @@ function MemberCard({ person, delay }: { person: TeamMember; delay: number }) {
           sizes="(min-width: 1024px) 285px, 50vw"
           className="aspect-[4/5] h-auto w-full object-cover transition-transform duration-700 group-hover:scale-[1.05]"
         />
-        <figcaption className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#10160e]/90 via-[#10160e]/45 to-transparent px-4 pt-14 pb-4 sm:px-5 sm:pb-5">
-          <div className="text-[0.95rem] font-semibold text-white sm:text-[1.05rem]">
-            {person.name}
-          </div>
-          <div className="mt-0.5 text-[13px] font-medium text-[#f4c79a]">
-            {person.role}
-          </div>
-        </figcaption>
       </figure>
     </Reveal>
   );
@@ -167,7 +160,7 @@ export default function TeamPage() {
         {/* Flex-wrap (not grid) so a short last row sits centered. */}
         <div className="mx-auto flex max-w-[1200px] flex-wrap justify-center gap-4 sm:gap-6">
           {team.map((p, i) => (
-            <MemberCard key={p.src} person={p} delay={(i % 4) * 80} />
+            <CrewCard key={p.src} person={p} delay={(i % 4) * 80} />
           ))}
         </div>
       </section>

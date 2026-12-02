@@ -34,13 +34,15 @@ export const owners: TeamMember[] = [
   },
 ];
 
-// TODO: placeholder names — replace with the real names and roles.
-export const team: TeamMember[] = [
-  { src: photo(2), name: "Rosa Martinez", role: "Team Member", alt: "Horizon Gardens team member taking notes in the yard" },
-  { src: photo(5), name: "Sarah Collins", role: "Team Member", alt: "Horizon Gardens team member in the nursery yard" },
-  { src: photo(6), name: "Daniela Cruz", role: "Team Member", alt: "Horizon Gardens team member smiling in the yard" },
-  { src: photo(15), name: "Kevin Tran", role: "Team Member", alt: "Horizon Gardens team member in a blue shirt and cap" },
-  { src: photo(3), name: "Linda & Carlos", role: "Team Members", alt: "Two Horizon Gardens team members side by side" },
-  { src: photo(14), name: "Ryan & Andre", role: "Team Members", alt: "Two Horizon Gardens team members in the yard" },
-  { src: photo(4), name: "Ana, Claire & Beth", role: "Team Members", alt: "Three Horizon Gardens team members in the yard" },
+export type CrewPhoto = { src: string; alt: string };
+
+// The crew is shown as photos only, under the section header (no names).
+export const team: CrewPhoto[] = [
+  { src: photo(2), alt: "Horizon Gardens team member taking notes in the yard" },
+  { src: photo(5), alt: "Horizon Gardens team member in the nursery yard" },
+  { src: photo(6), alt: "Horizon Gardens team member smiling in the yard" },
+  { src: photo(15), alt: "Horizon Gardens team member in a blue shirt and cap" },
+  { src: photo(3), alt: "Two Horizon Gardens team members side by side" },
+  { src: photo(14), alt: "Two Horizon Gardens team members in the yard" },
+  { src: photo(4), alt: "Three Horizon Gardens team members in the yard" },
 ];
