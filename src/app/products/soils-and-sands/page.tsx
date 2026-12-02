@@ -30,7 +30,7 @@ export default function SoilsAndSandsPage() {
       <PageBanner
         eyebrow="Soils & Sands"
         title="Soils & Sands"
-        description="From screened topsoil and composted blends to masonry and specialty sands — the base materials every planting bed, lawn, and hardscape project starts with."
+        description="From screened topsoil and composted blends to masonry and specialty sands: the base materials every planting bed, lawn, and hardscape project starts with."
       />
 
       <section className="mx-auto max-w-[1200px] px-6 py-20">

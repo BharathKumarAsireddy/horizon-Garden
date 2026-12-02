@@ -51,7 +51,7 @@ export default function AnnualsPage() {
         eyebrow="Why Our Annuals"
         title="The Quickest Way to Refresh a Bed"
         paragraphs={[
-          "Annuals are the quickest way to refresh a garden bed or planter — fast-growing, budget-friendly, and available in colors that rotate with the calendar.",
+          "Annuals are the quickest way to refresh a garden bed or planter. They're fast-growing, budget-friendly, and available in colors that rotate with the calendar.",
           "We restock regularly so you're never stuck choosing between last season's leftovers.",
         ]}
         image="/products/annuals.png"

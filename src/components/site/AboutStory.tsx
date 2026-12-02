@@ -16,21 +16,21 @@ export default function AboutStory() {
             Horizon Gardens grew out of New Horizons of the Palm Beaches, a
             landscape and irrigation company that&rsquo;s been working across
             Palm Beach County for over 20 years. We got tired of settling for
-            whatever the big box stores had in stock — so we built the
+            whatever the big box stores had in stock, so we built the
             supply yard we always wished existed.
           </p>
           <p className="m-0 mb-4.5 text-[1.02rem] leading-relaxed text-[#4b5b47]">
             Every plant, bag of mulch, and yard of topsoil that leaves our
             lot at {ADDRESS} is something our own crews already trust on
             their job sites. We&rsquo;re not guessing at what works in South
-            Florida&rsquo;s heat, humidity, and sandy soil — we&rsquo;re
+            Florida&rsquo;s heat, humidity, and sandy soil. We&rsquo;re
             planting it ourselves.
           </p>
           <p className="m-0 text-[1.02rem] leading-relaxed text-[#4b5b47]">
             Today, we&rsquo;re open to everyone: contractors and landscapers
             who need a supplier they can count on, and homeowners who just
             want their yard to look great. Same materials, same quality
-            promise, same team — no matter who&rsquo;s asking.
+            promise, same team, no matter who&rsquo;s asking.
           </p>
         </Reveal>
         <Reveal delay={90}>

@@ -10,7 +10,7 @@ export default function ServiceAreas() {
             Serving Palm Beach County
           </div>
           <h2 className="mx-auto mb-5 max-w-[760px] text-[clamp(1.8rem,4vw,2.8rem)] leading-[1.1] font-normal tracking-[-0.03em] text-white">
-            Our yard is in Loxahatchee Groves — we deliver across the western
+            Our yard is in Loxahatchee Groves, and we deliver across the western
             communities and beyond
           </h2>
           <p className="mx-auto mb-10 max-w-[560px] text-[1.02rem] leading-relaxed text-white/75">

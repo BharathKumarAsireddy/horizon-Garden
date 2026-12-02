@@ -23,7 +23,7 @@ export default function ProductsTeaser() {
               Everything the yard needs, in one stop
             </h2>
             <p className="mt-4.5 text-[1.05rem] leading-relaxed text-[#4b5b47]">
-              Plants, mulch, aggregate, and more — all in one yard.
+              Plants, mulch, aggregate and more, all in one yard.
             </p>
           </div>
           <Link

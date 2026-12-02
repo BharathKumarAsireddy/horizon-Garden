@@ -51,7 +51,7 @@ export default function TopiariesPage() {
         eyebrow="Why Our Topiaries"
         title="Instant Character, No Guesswork"
         paragraphs={[
-          "A well-placed topiary does more for curb appeal than almost anything else in the yard — clean, sculpted shapes that frame an entryway or anchor a patio.",
+          "A well-placed topiary does more for curb appeal than almost anything else in the yard. Clean, sculpted shapes that frame an entryway or anchor a patio.",
           "We carry shaped ficus and other classic topiary varieties, pruned and ready to drop straight into your landscape.",
         ]}
         image="/products/topiary.jpg"

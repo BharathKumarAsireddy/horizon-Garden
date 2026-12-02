@@ -122,7 +122,7 @@ export const productCategories = [
   {
     name: "Plants & Flowers",
     blurb:
-      "Hardy, South Florida-ready plants, seasonal color, and shaped topiaries — all picked for our sun, soil, and humidity.",
+      "Hardy, South Florida-ready plants, seasonal color, and shaped topiaries, all picked for our sun, soil, and humidity.",
   },
   {
     name: "Mulch & Soil",
@@ -251,7 +251,7 @@ export const soilTypes = [
   },
   {
     name: "Peat Moss",
-    note: "Conditions soil — light texture that holds moisture.",
+    note: "Conditions soil with a light texture that holds moisture.",
     color: "#4a3223",
     image: "/materials/peat-moss.png",
   },
@@ -357,7 +357,7 @@ export const rockBoulderTypes = [
 export const why = [
   {
     title: "Real Landscaper Knowledge",
-    body: "Our team doesn't just sell materials — we install them. Ask us anything about what works in your soil, your sun, your project.",
+    body: "Our team doesn't just sell materials. We install them too. Ask us anything about what works in your soil, your sun, your project.",
     icon: "users",
   },
   {
@@ -367,7 +367,7 @@ export const why = [
   },
   {
     title: "Everything In One Place",
-    body: "Plants, flowers, topiaries, mulch, aggregate, sand, and topsoil — all in one yard, all ready to go.",
+    body: "Plants, flowers, topiaries, mulch, aggregate, sand, and topsoil, all in one yard, all ready to go.",
     icon: "layers",
   },
   {
@@ -380,7 +380,7 @@ export const why = [
 export const faqs = [
   {
     q: "Do I need to be a contractor to shop here?",
-    a: "Not at all. We're open to everyone — homeowners, landscapers, contractors, property managers, and anyone else who needs quality landscape materials.",
+    a: "Not at all. We're open to everyone: homeowners, landscapers, contractors, property managers, and anyone else who needs quality landscape materials.",
   },
   {
     q: "Do you offer delivery?",
@@ -400,7 +400,7 @@ export const faqs = [
   },
   {
     q: "What are your hours?",
-    a: "We're open Monday–Saturday 7:30 AM–4:00 PM and Sunday 9:00 AM–3:00 PM at 230 D Rd in Loxahatchee Groves, FL.",
+    a: "We're open Monday to Saturday 7:30 AM - 4:00 PM and Sunday 9:00 AM - 3:00 PM at 230 D Rd in Loxahatchee Groves, FL.",
   },
 ];
 
@@ -476,8 +476,8 @@ export const MAPS_EMBED_URL =
   "https://maps.google.com/maps?q=230+D+Rd,+Loxahatchee+Groves,+FL+33470&z=15&output=embed";
 
 export const HOURS = [
-  { days: "Monday – Saturday", time: "7:30 AM – 4:00 PM" },
-  { days: "Sunday", time: "9:00 AM – 3:00 PM" },
+  { days: "Monday to Saturday", time: "7:30 AM - 4:00 PM" },
+  { days: "Sunday", time: "9:00 AM - 3:00 PM" },
 ];
 
 // Map pin for the D Rd yard (matches the BBB listing).

@@ -24,7 +24,7 @@ export default function AboutPage() {
       <PageBanner
         eyebrow="About Us"
         title="Built by landscapers, open to everyone"
-        description="20+ years working the ground in Palm Beach County — now stocking the yard we always wished existed."
+        description="20+ years working the ground in Palm Beach County, now stocking the yard we always wished existed."
       />
       <AboutStory />
       <Stats />

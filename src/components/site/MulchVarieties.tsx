@@ -14,7 +14,7 @@ export default function MulchVarieties() {
             Six finishes, one yard
           </h2>
           <p className="mt-4.5 text-[1.05rem] leading-relaxed text-[#4b5b47]">
-            From natural wood chips to deep reds — all in stock, by the bag
+            From natural wood chips to deep reds, all in stock, by the bag
             or by the yard.
           </p>
         </Reveal>

@@ -17,7 +17,7 @@ export default function AboutTeaser() {
         <p className="m-0 mb-7 text-[1.02rem] leading-relaxed text-white/82">
           Horizon Gardens grew out of a 20+ year Palm Beach County landscape
           company. We stock the same pro-grade plants and materials our own
-          crew trusts on the job — open to contractors and homeowners alike.
+          crew trusts on the job, open to contractors and homeowners alike.
         </p>
         <Link
           href="/about"

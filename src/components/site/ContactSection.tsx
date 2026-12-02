@@ -15,7 +15,7 @@ export default function ContactSection() {
             Ready to see what we&rsquo;ve got?
           </h2>
           <p className="m-0 mb-8 max-w-[460px] text-[1.1rem] leading-relaxed text-[#4b5b47]">
-            Stop by the yard at {ADDRESS} — or call and we&rsquo;ll get your
+            Stop by the yard at {ADDRESS} or call and we&rsquo;ll get your
             order ready for pickup or delivery.
           </p>
           <div className="flex flex-wrap gap-3.5">

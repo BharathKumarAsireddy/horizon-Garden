@@ -10,7 +10,7 @@ import { pageMetadata } from "@/lib/seo";
 export const metadata: Metadata = pageMetadata({
   title: "Gallery",
   description:
-    "Photos from the Horizon Gardens nursery yard in Loxahatchee Groves, FL — palms, flowers, annuals, topiaries, landscape plants and more.",
+    "Photos from the Horizon Gardens nursery yard in Loxahatchee Groves, FL: palms, flowers, annuals, topiaries, landscape plants and more.",
   path: "/gallery",
 });
 
@@ -21,7 +21,7 @@ export default function GalleryPage() {
       <PageBanner
         eyebrow="Gallery"
         title="A look around the yard"
-        description="Flowers, annuals, topiaries and landscape plants — photographed right here at Horizon Gardens."
+        description="Flowers, annuals, topiaries and landscape plants, photographed right here at Horizon Gardens."
       />
       <section className="bg-[#eef1e7] px-6 py-20">
         <div className="mx-auto max-w-[1200px]">

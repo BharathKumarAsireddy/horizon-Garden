@@ -13,7 +13,7 @@ export default function FinalCta() {
           Ready to see what we&rsquo;ve got?
         </h2>
         <p className="mx-auto mb-5 max-w-[560px] text-[1.1rem] leading-relaxed text-[#4b5b47]">
-          Stop by the yard at {ADDRESS} — or call and we&rsquo;ll get your
+          Stop by the yard at {ADDRESS} or call and we&rsquo;ll get your
           order ready for pickup or delivery.
         </p>
         <div className="mt-3.5 flex flex-wrap justify-center gap-3.5">

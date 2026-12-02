@@ -86,7 +86,7 @@ export default function Hero() {
             className="animate-hero-rise mt-6 max-w-[500px] text-[clamp(1rem,1.3vw,1.15rem)] leading-relaxed font-medium text-[#f4ecd8]/90 [text-shadow:0_2px_14px_rgba(0,0,0,0.4)]"
             style={rise(450)}
           >
-            Pro-grade plants, flowers, mulch &amp; landscape materials —
+            Pro-grade plants, flowers, mulch &amp; landscape materials,
             locally sourced and ready for pickup or delivery. Open to
             everyone.
           </p>

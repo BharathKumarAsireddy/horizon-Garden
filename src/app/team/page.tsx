@@ -116,7 +116,7 @@ export default function TeamPage() {
       <PageBanner
         eyebrow="Our Team"
         title="The people behind the yard"
-        description="The crew in Loxahatchee Groves who know plants, materials and South Florida landscapes — and are glad to help with yours."
+        description="The crew in Loxahatchee Groves who know plants, materials and South Florida landscapes, and are glad to help with yours."
       />
 
       {/* The whole crew */}

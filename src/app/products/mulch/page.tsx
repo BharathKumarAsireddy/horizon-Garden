@@ -13,7 +13,7 @@ import { breadcrumbSchema, jsonLd, pageMetadata } from "@/lib/seo";
 export const metadata: Metadata = pageMetadata({
   title: "Mulch",
   description:
-    "Red, brown, black, cypress, pine bark, eucalyptus and more — mulch in bags or bulk by the yard in Loxahatchee Groves, FL. Pickup or Palm Beach County delivery.",
+    "Red, brown, black, cypress, pine bark, eucalyptus and more. Mulch in bags or bulk by the yard in Loxahatchee Groves, FL. Pickup or Palm Beach County delivery.",
   path: "/products/mulch",
 });
 
@@ -30,7 +30,7 @@ export default function MulchPage() {
       <PageBanner
         eyebrow="Mulch"
         title="Wood Mulch"
-        description="Every color and finish we carry — natural wood blends for beds, pathways, and every landscaping project."
+        description="Every color and finish we carry, from natural wood blends for beds, pathways, and every landscaping project."
       />
 
       <section className="mx-auto max-w-[1200px] px-6 py-20">

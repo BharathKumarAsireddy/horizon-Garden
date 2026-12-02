@@ -51,7 +51,7 @@ export default function FlowersPage() {
         eyebrow="Why Our Flowers"
         title="A Little Color Goes a Long Way"
         paragraphs={[
-          "Flowers do a lot of work for a small footprint — a few beds of seasonal color can change the whole feel of a yard. We rotate our stock so there's always something in bloom.",
+          "Flowers do a lot of work for a small footprint. A few beds of seasonal color can change the whole feel of a yard. We rotate our stock so there's always something in bloom.",
           "From mandevilla vines for trellises and mailboxes to bedding flowers for borders and planters, we carry what actually performs in Florida sun.",
         ]}
         image="/products/flower-in-hero.jpg"

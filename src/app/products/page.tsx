@@ -12,7 +12,7 @@ import { breadcrumbSchema, jsonLd, pageMetadata } from "@/lib/seo";
 export const metadata: Metadata = pageMetadata({
   title: "Plants & Landscape Supplies",
   description:
-    "Landscape plants, flowers, annuals, topiaries, mulch, topsoil, sand and rock at our Loxahatchee Groves nursery — pickup or delivery across Palm Beach County.",
+    "Landscape plants, flowers, annuals, topiaries, mulch, topsoil, sand and rock at our Loxahatchee Groves nursery, with pickup or delivery across Palm Beach County.",
   path: "/products",
 });
 
@@ -29,7 +29,7 @@ export default function ProductsPage() {
       <PageBanner
         eyebrow="Our Products"
         title="Everything for your next project, all in one yard"
-        description="Pro-grade plants, mulch, and bulk materials — stocked the same way our own crew uses them on the job."
+        description="Pro-grade plants, mulch, and bulk materials, stocked the same way our own crew uses them on the job."
       />
       <ProductCatalog />
       <QualityPromise />
